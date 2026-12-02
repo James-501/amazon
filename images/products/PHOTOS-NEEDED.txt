@@ -1,0 +1,55 @@
+PICTURES TO REPLACE WITH REAL PHOTOS
+====================================
+
+These 38 products currently show a drawn illustration. To use a real photo for everyone:
+
+ 1. Take or download a good photo of the product (square or nearly square works best).
+ 2. Save it in this folder (images/products) with the SAME file name shown below, replacing the old picture.
+    (If your photo is a .jpg, either convert it to .png, or open Admin > Products > Edit and upload it there.)
+ 3. Refresh the shop (Ctrl+F5).
+
+Or use the admin: Products > Photo (one product) or 'Real product photos' (many at once, name each file with the product's short name below, for example shea-butter.jpg).
+Photos added in the admin are saved in that browser only.
+
+Only use photos you took yourself or that you have the right to use.
+
+SHORT NAME            FILE TO REPLACE                  PRODUCT
+-------------------------------------------------------------------------------
+shea-butter           shea-butter.png                  Pure Shea Butter 250g
+black-soap            black-soap.png                   African Black Soap - 3 Bars
+hair-oil              hair-oil.png                     Argan Hair Oil 60ml
+body-lotion           body-lotion.png                  Cocoa Body Lotion 400ml
+lip-balm              lip-balm.png                     Lip Balm - 3 Pack
+perfume               perfume.png                      Eau de Parfum 50ml
+face-wash             face-wash.png                    Gentle Face Wash 150ml
+coconut-oil           coconut-oil.png                  Virgin Coconut Oil 500ml
+earbuds               earbuds.png                      Wireless Earbuds
+power-bank            power-bank.png                   Power Bank 20000mAh
+speaker               speaker.png                      Bluetooth Speaker
+phone-charger         phone-charger.png                Fast Phone Charger 20W
+led-bulbs             led-bulbs.png                    LED Smart Bulbs - 4 Pack
+smartwatch            smartwatch.png                   Smart Fitness Watch
+usb-cable             usb-cable.png                    USB-C Charging Cable 2m
+desk-fan              desk-fan.png                     Rechargeable Desk Fan
+football              football.png                     Official Size Football
+yoga-mat              yoga-mat.png                     Non-Slip Yoga Mat
+dumbbells             dumbbells.png                    Dumbbell Set 2 x 5kg
+skipping-rope         skipping-rope.png                Speed Skipping Rope
+water-bottle          water-bottle.png                 Insulated Water Bottle 1L
+resistance-bands      resistance-bands.png             Resistance Bands Set
+cocoa-gift-box        cocoa-gift-box.png               Ghana Cocoa Gift Box
+honey                 honey.png                        Pure Natural Honey 500g
+green-tea             green-tea.png                    Green Tea - 40 Bags
+spice-mix             spice-mix.png                    Jollof Spice Mix 200g
+peanuts               peanuts.png                      Roasted Peanuts 500g
+chocolate-bars        chocolate-bars.png               Dark Chocolate Bars - 3 Pack
+kente-scarf           kente-scarf.png                  Hand-Woven Kente Scarf
+print-shirt           print-shirt.png                  African Print Shirt
+leather-sandals       leather-sandals.png              Leather Sandals
+beaded-necklace       beaded-necklace.png              Beaded Necklace
+tote-bag              tote-bag.png                     Ankara Tote Bag
+frying-pan            frying-pan.png                   Non-Stick Frying Pan 28cm
+mug-set               mug-set.png                      Ceramic Mug Set - 6 Pieces
+bed-sheets            bed-sheets.png                   Cotton Bed Sheet Set
+baskets               baskets.png                      Woven Storage Baskets - 3 Pack
+wall-clock            wall-clock.png                   Modern Wall Clock

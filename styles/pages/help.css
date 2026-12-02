@@ -1,0 +1,19 @@
+/* ---------- Help Center ---------- */
+.js-help{max-width:900px}
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.hnav a{padding:8px 16px;border:1.5px solid #c5d1de;border-radius:99px;background:#fff;color:#0b5d6b;font-weight:600;text-decoration:none}
+.hnav a:hover{border-color:#0b6d80;background:#eefafc}.hnav a:active{background:#cdeef4}
+.js-help section{scroll-margin-top:76px}
+.hsteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.hstep{padding:14px;border:2px solid #dfe6ee;border-radius:14px;background:#fff;font:inherit;text-align:left;cursor:pointer}
+.hstep b{display:block;margin:6px 0 2px;font-size:16px}.hstep span{color:#565959;font-size:14px}.hstep .hi{font-size:28px}
+.hstep:hover{border-color:#0b6d80;background:#f2fbfd}.hstep.on{border-color:#0b6d80;background:linear-gradient(135deg,#e3f4f8,#fff4de)}
+.hdetail{margin-top:12px;padding:14px 16px;border-radius:12px;border:1px dashed #a9c4dc;background:linear-gradient(135deg,#eef6ff,#fff7ea);line-height:1.6}
+.hdetail ol{margin:8px 0 12px;padding-left:20px}
+.hpay{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.hpay .hstep.hl{border-color:#ff9900;box-shadow:0 0 0 3px rgba(255,153,0,.25)}
+.faq details{margin-bottom:8px;border:1.5px solid #dfe6ee;border-radius:12px;background:#fff}
+.faq summary{padding:12px 16px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::after{content:"+";font-size:20px;color:#0b6d80}.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:#f2fbfd;border-radius:12px}.faq details[open] summary{border-bottom:1px solid #e5eaf0}
+.faq p{margin:0;padding:12px 16px;color:#444;line-height:1.6}

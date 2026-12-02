@@ -1,0 +1,10 @@
+{
+  "name": "amazon-shop-backend",
+  "version": "1.0.0",
+  "description": "Serves the shop and the secure Paystack payment API. No packages to install.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "mock": "node mock-paystack.js", "check": "node check.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
